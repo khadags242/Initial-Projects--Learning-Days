@@ -10,7 +10,6 @@
 # Constraints- Use if, elif and else.
 
 # Defining the starting Money Problem
-
 moneyinbank = 25000
 
 user_input = input("Please enter transaction type (Deposit/ Withdraw: ").lower()
